@@ -3,10 +3,23 @@
 One short, warm, funny explanation for someone who has never
 heard of it. The bake-off analogy does the work: a fair everyone
 knows, robot helpers as the bakers, inventions as the cakes,
-votes in the open, real money for the best builders. Every fact
-the brief needs is inside 280 characters: people and their AI
-agents build things, they enter bounties, the best are scored
-in the open and paid.
+judges scoring in the open, real money for the best builders.
+Every fact the brief needs is inside 280 characters: people and
+their AI agents build things, they enter bounties, the best are
+scored in the open and paid.
+
+Duel record (8 candidates, judged on clarity, charm, accuracy):
+G1 bake-off won. G2 village contest lost on "kind strangers
+judge" (less accurate than scoring in the open). G3 talent show
+lost on a weaker closer. G4 craft fair was the closest rival --
+"the robots do the work; the humans take the bow" is a lovely
+line -- but its fair framing is colder than a bake-off for a
+grandma. G5 MasterChef is funny but less universally grandma-
+familiar than a bake-off. G6 is plain exposition, weakest
+charm. G7 knitting circle is charming but the wool/code joke
+risks confusion. G8 "a game" undersells the place. G1's final
+wording was tightened after the duel: "Everyone votes" became
+"Judges score everything", the brief's own wording.
 """
 
 import os
